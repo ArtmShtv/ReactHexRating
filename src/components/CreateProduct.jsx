@@ -29,7 +29,6 @@ function CreateProduct({ onCreated }) {
 
       const createdProduct = await res.json();
 
-      // optimistic update
       onCreated(createdProduct);
 
       setName("");
